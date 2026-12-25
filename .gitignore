@@ -1,0 +1,7 @@
+# Arquivos locais e dados privados do canal
+.agents/youtube/voice.md
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.DS_Store
